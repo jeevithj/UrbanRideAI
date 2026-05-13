@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.pyc
+venv/
+env/
+.env
+
+# Data files (too large for GitHub)
+data/*.parquet
+data/*.csv
+data/charts/
+
+# Model file (too large)
+models/demand_model.pkl
+models/lstm_model.pkl
+models/*.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
